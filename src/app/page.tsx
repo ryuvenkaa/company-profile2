@@ -249,9 +249,9 @@ export default function HomePage() {
 
           {/* Footer Link Utama */}
           <div className="text-xs text-slate-500 dark:text-slate-400 flex items-center gap-1.5">
-            <span>Informasi umum sekolah tersedia di website utama SMK Banjarasri.</span>
+            <span>Informasi umum sekolah tersedia di website utama Yayasan Tri karya Pembangunan Banjarasri.</span>
             <a
-              href="https://alfari.my.id"
+              href="https://banjarasri.com/"
               target="_blank"
               rel="noopener noreferrer"
               className="font-semibold text-sky-600 dark:text-sky-400 hover:underline inline-flex items-center gap-0.5"
