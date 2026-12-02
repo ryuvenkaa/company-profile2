@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
-import { Inter, JetBrains_Mono } from "next/font/google";
+import { Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/theme-provider";
+import { AudioProvider } from "@/components/audio-provider";
+import { CrtEasterEgg } from "@/components/crt-easter-egg";
 
-const inter = Inter({
+const jakartaSans = Plus_Jakarta_Sans({
   subsets: ["latin"],
   variable: "--font-inter",
   display: "swap",
@@ -39,7 +41,7 @@ export default function RootLayout({
   return (
     <html lang="id" suppressHydrationWarning>
       <body
-        className={`${inter.variable} ${jetbrainsMono.variable} font-sans antialiased bg-slate-50 dark:bg-[#080d1a] text-slate-900 dark:text-slate-100 min-h-screen selection:bg-sky-500 selection:text-white`}
+        className={`${jakartaSans.variable} ${jetbrainsMono.variable} font-sans antialiased bg-[#fcfcfd] dark:bg-[#0b1120] text-slate-900 dark:text-slate-100 min-h-screen selection:bg-blue-600 selection:text-white`}
       >
         <ThemeProvider
           attribute="class"
@@ -47,7 +49,10 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
-          {children}
+          <AudioProvider>
+            <CrtEasterEgg />
+            {children}
+          </AudioProvider>
         </ThemeProvider>
       </body>
     </html>
